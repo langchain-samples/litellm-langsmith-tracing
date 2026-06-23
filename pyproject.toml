@@ -5,7 +5,7 @@ description = "Demo: tracing LiteLLM calls in LangSmith"
 requires-python = ">=3.10"
 dependencies = [
     "litellm>=1.55.0",
-    "langsmith>=0.3.0",
+    "langsmith>=0.8.18",
     "langchain-litellm>=0.6.6",
     "langchain-core>=0.3.0",
     "openai>=1.0.0",
